@@ -88,7 +88,8 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
-<img width="837" height="463" alt="image" src="https://github.com/user-attachments/assets/3141a8cd-979a-4287-96a2-3c0f395908ee" />
+<img width="813" height="597" alt="Screenshot 2026-11-03 135652" src="https://github.com/user-attachments/assets/1f8b461b-b0c3-43a7-abbb-dc52ddd6e155" />
+
 
 
 
