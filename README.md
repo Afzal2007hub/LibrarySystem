@@ -1,7 +1,7 @@
 # Library-Management-System
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225220065
+# Name: Mohamed Afzal N
+# Date: 28/11/2026
 
 
 # AIM:
@@ -28,6 +28,9 @@ A use case diagram is a graphical depiction of a user's possible interactions wi
 UML is the modeling toolkit that you can use to build your diagrams. Use cases are represented with a labeled oval shape.
 
 Stick figures represent actors in the process, and the actor's participation in the system is modeled with a line between the actor and use case.
+
+
+
 # UML use case diagrams are ideal for:
 
 Representing the goals of system-user interactions
@@ -40,6 +43,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="642" height="642" alt="Screenshot 2026-10-15 235219" src="https://github.com/user-attachments/assets/e501df19-627a-46ed-89bf-5c0d6a143abf" />
 
 
 
@@ -60,6 +64,10 @@ Create detailed charts that…
 
 
 
+<img width="857" height="617" alt="image" src="https://github.com/user-attachments/assets/5df2d9eb-46d3-467f-b3bf-3e4f2e83883b" />
+
+
+
 # COMMUNICTION DIAGRAM:
 
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
@@ -67,6 +75,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="802" height="635" alt="image" src="https://github.com/user-attachments/assets/9adb4ce0-d220-4f3e-b5c7-3d66d8813581" />
 
 
 # PACKAGE DIAGRAM:
@@ -79,6 +88,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="837" height="463" alt="image" src="https://github.com/user-attachments/assets/3141a8cd-979a-4287-96a2-3c0f395908ee" />
 
 
 
@@ -97,6 +107,8 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+
+<img width="860" height="606" alt="image" src="https://github.com/user-attachments/assets/2eeefe8d-9998-4e14-a893-fd151e26a6ad" />
 
 
 
@@ -118,6 +130,8 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+
+<img width="780" height="587" alt="image" src="https://github.com/user-attachments/assets/c18f5c30-424d-404a-b1bb-5dc855e180d9" />
 
 
 
